@@ -8,6 +8,8 @@ You can use [monaco-textmate](https://www.npmjs.com/package/monaco-textmate) to 
 
 Once the tokens are tmGrammar compatible, you need to convert vscode generated theme data to monaco-editor compatible api. This package does exactly that.
 
+File and directory conversion resolve each `include` relative to the theme that declares it. Child colors override inherited colors, and child token rules follow the inherited rules. When calling `convertTheme` with an object, resolve any includes first.
+
 ## CLI Usage: 
 ```sh
 npx monaco-vscode-textmate-theme-converter -i <input-file-or-folder-path> -o <output-file-or-folder-path>

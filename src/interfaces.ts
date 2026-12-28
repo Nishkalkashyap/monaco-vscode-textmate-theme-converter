@@ -3,6 +3,7 @@ import * as monaco from 'monaco-editor';
 
 
 export interface IVSCodeTheme {
+    include?: string;
     "$schema": "vscode://schemas/color-theme",
     "type": 'dark' | 'light',
     colors: { [name: string]: string };
